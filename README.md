@@ -1,1 +1,20 @@
 # Advanced-DECODER-Toolkit
+🔓 Advanced Decoder Toolkit
+
+The Advanced Decoder Toolkit is a lightweight utility designed to decode and convert multiple encoded data formats quickly and efficiently. It helps simplify common encoding/decoding tasks used in cybersecurity and data analysis workflows.
+
+⚙️ Features:
+Supports multiple encoding types (Base64, Hex, URL encoding, etc.)
+Fast conversion between encoded and readable formats
+Simple command-line interface
+Lightweight and easy to extend with new decoders
+Useful for penetration testing labs and learning environments
+🎯 Purpose:
+
+This tool is designed for educational cybersecurity practice, helping users understand how data encoding works and how it can be reversed during analysis.
+
+📌 Use Cases:
+Decoding captured web payloads
+Analyzing encoded strings in security labs
+Learning how encoding schemes work
+Quick transformation of data formats
