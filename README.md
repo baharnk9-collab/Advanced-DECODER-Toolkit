@@ -25,3 +25,15 @@ git clone https://github.com/whoami136/Advanced-DECODER-Toolkit.git
 cd Advanced-DECODER-Toolkit
 bash alldecoder.sh
 ```
+## Requirements
+
+- Kali Linux / Linux
+- Base utilities included with most Linux distributions
+- Bash
+
+Install:
+
+```bash
+sudo apt update
+sudo apt install coreutils -y
+```
