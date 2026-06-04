@@ -18,3 +18,10 @@ Decoding captured web payloads
 Analyzing encoded strings in security labs
 Learning how encoding schemes work
 Quick transformation of data formats
+## Installation
+
+```bash
+git clone https://github.com/whoami136/Advanced-DECODER-Toolkit.git
+cd Advanced-DECODER-Toolkit
+bash alldecoder.sh
+```
